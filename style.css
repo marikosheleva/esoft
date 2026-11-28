@@ -1,0 +1,105 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.sky {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, darkblue 15%, darkorange 55%, red 100%);
+}
+
+.home {
+    width: 400px;
+    height: 450px;
+    background-color: #b5432e;
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent 0 26px,
+            #5a1a0f 30px 2px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            #5a1a0f 0 2px,
+            transparent 2px 45px
+        ); 
+}
+
+.roof {
+    bottom: 100px;
+    left: -20px;
+    width: 0;
+    height: 0;
+    border-left: 220px solid transparent;
+    border-right: 220px solid transparent;
+    border-bottom: 100px solid rgb(78, 22, 22);
+    position: relative;
+}
+
+.door::after {
+    content: "";
+    width: 20px;
+    height: 15px;
+    background: gold;
+    border-radius: 50%;
+    position: absolute;
+    right: 8px;
+    top: 100px;
+}
+
+.chimney {
+    width: 50px;
+    height: 70px;
+    background: #444;
+    position: absolute;
+    left: 40px;
+    top: -60px;
+    transform: rotate(25deg);
+    top: -43px;
+}
+
+.window {
+    width: 100px;
+    height: 100px;
+    left: 150px;
+    bottom: 20px;
+    position: relative;
+    background: lightblue;
+    border-radius: 50%;
+    border: 3px solid #333;
+}
+
+.door {
+    width: 100px;
+    height: 190px;
+    background: #4b2d10;
+    border-radius: 5px;
+    position: relative;
+    left: 150px;
+    top: 54px;
+}
+
+.earth {
+    width: 100%;
+    height: 25.4%;
+    background-color: rgb(4, 61, 4);
+    display: flex;
+    position: absolute;
+    bottom: 0px;
+}
+
+.moon {
+    width: 80px;
+    height: 80px;
+    background: lightyellow;
+    border-radius: 50%;
+    position: absolute;
+    top: 50px;
+    right: 80px;
+    box-shadow: 0 0 30px lightyellow;
+}
